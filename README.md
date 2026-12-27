@@ -1,2 +1,1 @@
-# kadeneodell-cmd.github.io
-Pages for Wobbly Autoposter
+Pages for Wobbly Autoposter, a personal tool that uploads videos to its owner's YouTube channel.
